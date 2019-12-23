@@ -1,5 +1,5 @@
-This approach alters msp messages going out to a specified UART to
-be compatible with Betaflight (DJI goggles). This way you can still
+This approach alters msp messages going out to the specified UART to
+be compatible with DJI goggles (Betaflight). This way you can still
 use the iNav Configurator on your regular UART.
 
 At compile time you define which UART the AirUnit is connected to.
@@ -10,7 +10,7 @@ It would be nice to create a CLI command to do this at runtime.
 The DJI OSD does not currently support Speed or Altitude, so someone
 came up with the idea to shove those values into the [CRAFT_NAME].
 If you want to see Speed and Altitude, use the OSD editor to
-enable Craft_name and position it.  Currently hard code to MPH and feet.
+enable Craft_name and position it.  Currently hard coded to MPH and feet.
 
 The flight modes don't exactly match right now. Will fix soon.
 
