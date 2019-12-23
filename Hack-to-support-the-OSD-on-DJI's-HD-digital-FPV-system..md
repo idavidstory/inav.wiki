@@ -3,9 +3,10 @@ be compatible with DJI goggles (Betaflight). This way you can still
 use the iNav Configurator on your regular UART.
 
 At compile time you define which UART the AirUnit is connected to.
-msp_serial.c (line 69)
-djiUartIndex = findSerialPortIndexByIdentifier(SERIAL_PORT_USART1);
-It would be nice to create a CLI command to do this at runtime.
+msp_serial.c (line 69).  I was using UART1.  It would be nice to
+create a CLI command to do this at runtime.
+
+`djiUartIndex = findSerialPortIndexByIdentifier(SERIAL_PORT_USART1);`
 
 The DJI OSD does not currently support Speed or Altitude, so d3ngit
 came up with the idea to shove those values into the [CRAFT_NAME].
