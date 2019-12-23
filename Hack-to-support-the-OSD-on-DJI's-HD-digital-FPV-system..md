@@ -7,7 +7,7 @@ msp_serial.c (line 69)
 djiUartIndex = findSerialPortIndexByIdentifier(SERIAL_PORT_USART1);
 It would be nice to create a CLI command to do this at runtime.
 
-The DJI OSD does not currently support Speed or Altitude, so someone
+The DJI OSD does not currently support Speed or Altitude, so d3ngit
 came up with the idea to shove those values into the [CRAFT_NAME].
 If you want to see Speed and Altitude, use the OSD editor to
 enable Craft_name and position it.  Currently hard coded to MPH and feet.
